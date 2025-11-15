@@ -1,0 +1,26 @@
+Ann Potting
+C++ Programming 1
+The Roasted Bean Payroll
+
+
+Owner's Salary
+Name                Monthly Pay         
+Bobbie Draper       5769.23              
+
+Hourly Output
+Name                Monthly Pay         Tips          Total
+Jim Holden          2120.00             80.00          2200.00
+Naomi Nagata        1703.75             120.00          1823.75
+Amos Burton         1880.00             160.00          2040.00
+Frankie Adams       1684.75             200.00          1884.75
+
+Total Monthly Pay for Hourly Employees (excluding tips): $7388.50
+
+Salary Output
+Name                Monthly Pay         Tips
+Fred Johnson        3176.92             240.00          3416.92
+Chrisjen Avasarala  3061.54             0.00          3061.54
+
+Total Monthly Pay for Salaried Employees (excluding tips): $6238.46
+
+ Total Monthly Pay for All Employees (excluding tips): $13626.96
